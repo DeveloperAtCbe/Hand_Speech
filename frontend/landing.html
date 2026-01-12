@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoxaSign - Real-time Communication Platform</title>
+    <link rel="stylesheet" href="/css/landing.css">
+</head>
+
+<body>
+    <!-- Landing Page Container -->
+    <div class="landing-container">
+        <!-- Left Side - White Card -->
+        <div class="landing-card">
+            <div class="card-content">
+                <!-- Logo/Branding -->
+                <div class="brand">
+                    <div class="brand-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#3B82F6" />
+                            <path d="M20 10L28 15V25L20 30L12 25V15L20 10Z" fill="white" />
+                        </svg>
+                    </div>
+                    <h1 class="brand-name">VoxaSign</h1>
+                </div>
+
+                <!-- Welcome Message -->
+                <div class="welcome-section">
+                    <h2 class="welcome-title">Welcome to VoxaSign</h2>
+                    <p class="welcome-subtitle">Real-time voice and sign language communication</p>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="action-section">
+                    <button id="create-session-landing" class="btn-primary-landing">
+                        <span class="btn-icon">➕</span>
+                        <span class="btn-text">Create New Session</span>
+                    </button>
+
+                    <button id="join-session-landing" class="btn-secondary-landing">
+                        <span class="btn-icon">🔗</span>
+                        <span class="btn-text">Join Existing Session</span>
+                    </button>
+                </div>
+
+                <!-- Divider -->
+                <div class="divider">
+                    <span class="divider-text">or</span>
+                </div>
+
+                <!-- Quick Info -->
+                <div class="quick-info">
+                    <div class="info-item">
+                        <span class="info-icon">🎤</span>
+                        <span class="info-text">Voice Input</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">👋</span>
+                        <span class="info-text">Sign Language</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">💬</span>
+                        <span class="info-text">Real-time Chat</span>
+                    </div>
+                </div>
+
+                <!-- Footer Note -->
+                <p class="footer-note">
+                    No registration required • Free to use • Secure sessions
+                </p>
+            </div>
+        </div>
+
+        <!-- Right Side - Gradient Visual -->
+        <div class="landing-visual">
+            <div class="gradient-overlay"></div>
+            <div class="visual-content">
+                <div class="floating-element element-1"></div>
+                <div class="floating-element element-2"></div>
+                <div class="floating-element element-3"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden Screens (existing functionality) -->
+    <div class="hidden-screens" style="display: none;">
+        <!-- Your existing create-screen, join-screen, comm-screen will be shown when buttons are clicked -->
+        <!-- We'll update the JavaScript to show these screens -->
+    </div>
+
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+    <script src="js/socket.js"></script>
+    <script src="js/ui_state.js"></script>
+    <script src="js/session.js"></script>
+    <script src="js/voice_input.js"></script>
+    <script src="js/gesture_classifier.js"></script>
+    <script src="js/sign_input.js"></script>
+    <script src="js/avatar_renderer.js"></script>
+    <script src="js/landing.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

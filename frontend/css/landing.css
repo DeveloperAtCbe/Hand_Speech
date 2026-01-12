@@ -1,0 +1,535 @@
+/* Modern Landing Page Styles - Inspired by Dribbble Design */
+
+:root {
+    /* Modern Color Palette */
+    --primary-blue: #3B82F6;
+    --primary-blue-hover: #2563EB;
+    --gradient-start: #1E40AF;
+    --gradient-mid: #3B82F6;
+    --gradient-end: #06B6D4;
+
+    /* Neutrals */
+    --dark-bg: #0F172A;
+    --card-white: #FFFFFF;
+    --text-primary: #1E293B;
+    --text-secondary: #64748B;
+    --text-muted: #94A3B8;
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 3rem;
+
+    /* Border Radius */
+    --radius-sm: 0.5rem;
+    --radius-md: 1rem;
+    --radius-lg: 1.5rem;
+    --radius-xl: 2rem;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    overflow: hidden;
+    height: 100vh;
+    background: var(--dark-bg);
+}
+
+/* Landing Container - Split Screen */
+.landing-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: #0F172A;
+}
+
+/* Dramatic Wavy Background - Matching Dribbble Reference */
+.landing-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        url("data:image/svg+xml,%3Csvg width='1920' height='1080' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,300 Q480,200 960,300 T1920,300 L1920,0 L0,0 Z' fill='%231e293b' opacity='0.3'/%3E%3Cpath d='M0,400 Q480,300 960,400 T1920,400 L1920,0 L0,0 Z' fill='%23334155' opacity='0.2'/%3E%3Cpath d='M0,500 Q480,400 960,500 T1920,500 L1920,0 L0,0 Z' fill='%23475569' opacity='0.15'/%3E%3Cpath d='M0,600 Q480,500 960,600 T1920,600 L1920,0 L0,0 Z' fill='%23334155' opacity='0.1'/%3E%3C/svg%3E");
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}
+
+.landing-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(ellipse at 20% 30%, rgba(30, 64, 175, 0.15) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 70%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+    z-index: 0;
+}
+
+/* Left Side - White Card */
+.landing-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.card-content {
+    background: var(--card-white);
+    border-radius: var(--radius-xl);
+    padding: 3rem;
+    max-width: 520px;
+    width: 90%;
+    box-shadow:
+        0 25px 50px -12px rgba(0, 0, 0, 0.4),
+        0 10px 20px -5px rgba(0, 0, 0, 0.3),
+        0 0 0 1px rgba(0, 0, 0, 0.05);
+    animation: slideInLeft 0.8s ease-out;
+    position: relative;
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Branding */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.brand-icon svg {
+    display: block;
+    filter: drop-shadow(0 4px 6px rgba(59, 130, 246, 0.3));
+}
+
+.brand-name {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+}
+
+/* Welcome Section */
+.welcome-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.welcome-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-xs);
+    letter-spacing: -0.03em;
+}
+
+.welcome-subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* Action Buttons */
+.action-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.btn-primary-landing,
+.btn-secondary-landing {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary-landing {
+    background: var(--primary-blue);
+    color: white;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.btn-primary-landing:hover {
+    background: var(--primary-blue-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.4);
+}
+
+.btn-primary-landing:active {
+    transform: translateY(0);
+}
+
+.btn-secondary-landing {
+    background: transparent;
+    color: var(--text-primary);
+    border: 2px solid #E2E8F0;
+}
+
+.btn-secondary-landing:hover {
+    background: #F8FAFC;
+    border-color: var(--primary-blue);
+    color: var(--primary-blue);
+    transform: translateY(-2px);
+}
+
+.btn-icon {
+    font-size: 1.25rem;
+}
+
+/* Divider */
+.divider {
+    position: relative;
+    text-align: center;
+    margin: var(--spacing-lg) 0;
+}
+
+.divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #E2E8F0;
+}
+
+.divider-text {
+    position: relative;
+    background: var(--card-white);
+    padding: 0 var(--spacing-sm);
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* Quick Info */
+.quick-info {
+    display: flex;
+    justify-content: space-around;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.info-icon {
+    font-size: 1.5rem;
+    filter: grayscale(0.3);
+}
+
+.info-text {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+/* Footer Note */
+.footer-note {
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* Right Side - Gradient Visual */
+.landing-visual {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 50%, #06B6D4 100%);
+}
+
+/* Vibrant Liquid Gradient - Matching Dribbble Reference */
+.gradient-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(circle at 30% 20%, rgba(6, 182, 212, 0.8) 0%, transparent 40%),
+        radial-gradient(circle at 70% 80%, rgba(59, 130, 246, 0.6) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(30, 64, 175, 0.7) 0%, transparent 60%);
+    animation: gradientPulse 10s ease-in-out infinite;
+}
+
+@keyframes gradientPulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.8;
+        transform: scale(1.1);
+    }
+}
+
+/* Flowing Liquid Pattern - Cyan Highlights */
+.gradient-overlay::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background:
+        radial-gradient(ellipse at 20% 30%, rgba(6, 182, 212, 0.9) 0%, transparent 30%),
+        radial-gradient(ellipse at 80% 70%, rgba(14, 165, 233, 0.7) 0%, transparent 40%),
+        radial-gradient(ellipse at 50% 50%, rgba(59, 130, 246, 0.5) 0%, transparent 50%),
+        radial-gradient(ellipse at 40% 80%, rgba(6, 182, 212, 0.6) 0%, transparent 35%);
+    animation: liquidFlow 20s ease-in-out infinite;
+    filter: blur(40px);
+}
+
+@keyframes liquidFlow {
+
+    0%,
+    100% {
+        transform: translate(0, 0) rotate(0deg) scale(1);
+    }
+
+    25% {
+        transform: translate(10%, -10%) rotate(90deg) scale(1.1);
+    }
+
+    50% {
+        transform: translate(-5%, 10%) rotate(180deg) scale(0.9);
+    }
+
+    75% {
+        transform: translate(-10%, -5%) rotate(270deg) scale(1.05);
+    }
+}
+
+/* Additional Flowing Effect */
+.gradient-overlay::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        linear-gradient(45deg, transparent 30%, rgba(6, 182, 212, 0.3) 50%, transparent 70%),
+        linear-gradient(-45deg, transparent 30%, rgba(14, 165, 233, 0.2) 50%, transparent 70%);
+    animation: shimmer 15s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+
+    0%,
+    100% {
+        opacity: 0.5;
+        transform: translateX(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateX(20px);
+    }
+}
+
+/* Floating Elements - Flowing Liquid Marble Pattern */
+.visual-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Create flowing liquid/marble effect instead of circles */
+.floating-element {
+    position: absolute;
+    border-radius: 50%;
+    background: transparent;
+    filter: blur(60px);
+    opacity: 0.6;
+    mix-blend-mode: screen;
+}
+
+.element-1 {
+    width: 400px;
+    height: 400px;
+    top: 10%;
+    left: 5%;
+    background: radial-gradient(circle, rgba(6, 182, 212, 0.8) 0%, transparent 70%);
+    animation: liquidSwirl1 25s ease-in-out infinite;
+}
+
+.element-2 {
+    width: 350px;
+    height: 350px;
+    top: 50%;
+    right: 10%;
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.7) 0%, transparent 70%);
+    animation: liquidSwirl2 30s ease-in-out infinite;
+}
+
+.element-3 {
+    width: 300px;
+    height: 300px;
+    bottom: 15%;
+    left: 30%;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.6) 0%, transparent 70%);
+    animation: liquidSwirl3 28s ease-in-out infinite;
+}
+
+/* Flowing liquid animations - creates marble/paint swirl effect */
+@keyframes liquidSwirl1 {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+        border-radius: 50% 40% 60% 50%;
+    }
+
+    25% {
+        transform: translate(30px, -40px) scale(1.1);
+        border-radius: 40% 60% 50% 40%;
+    }
+
+    50% {
+        transform: translate(-20px, 30px) scale(0.9);
+        border-radius: 60% 50% 40% 60%;
+    }
+
+    75% {
+        transform: translate(40px, 20px) scale(1.05);
+        border-radius: 50% 60% 50% 40%;
+    }
+}
+
+@keyframes liquidSwirl2 {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1) rotate(0deg);
+        border-radius: 45% 55% 50% 50%;
+    }
+
+    33% {
+        transform: translate(-35px, 25px) scale(1.08) rotate(120deg);
+        border-radius: 55% 45% 60% 40%;
+    }
+
+    66% {
+        transform: translate(25px, -30px) scale(0.95) rotate(240deg);
+        border-radius: 40% 60% 45% 55%;
+    }
+}
+
+@keyframes liquidSwirl3 {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+        border-radius: 50% 50% 40% 60%;
+    }
+
+    30% {
+        transform: translate(20px, 35px) scale(1.12);
+        border-radius: 60% 40% 55% 45%;
+    }
+
+    60% {
+        transform: translate(-30px, -25px) scale(0.92);
+        border-radius: 45% 55% 40% 60%;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .landing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .landing-visual {
+        display: none;
+    }
+
+    .card-content {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .card-content {
+        padding: var(--spacing-lg);
+    }
+
+    .welcome-title {
+        font-size: 1.5rem;
+    }
+
+    .brand-name {
+        font-size: 1.5rem;
+    }
+
+    .quick-info {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .info-item {
+        flex-direction: row;
+        justify-content: flex-start;
+        padding: var(--spacing-sm);
+        background: #F8FAFC;
+        border-radius: var(--radius-sm);
+    }
+}

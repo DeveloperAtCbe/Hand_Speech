@@ -1,0 +1,330 @@
+{
+  "phrases": {
+    "hello": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "hello",
+      "duration": 12.0
+    },
+    "thank you": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "thank_you",
+      "duration": 12.0
+    },
+    "good morning": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "good_morning",
+      "duration": 12.0
+    },
+    "good afternoon": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "good_afternoon",
+      "duration": 12.0
+    },
+    "good evening": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "good_evening",
+      "duration": 12.0
+    },
+    "good night": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "good_night",
+      "duration": 12.0
+    },
+    "how are you": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "how_are_you",
+      "duration": 12.0
+    },
+    "please": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "please",
+      "duration": 12.0
+    },
+    "sorry": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "sorry",
+      "duration": 12.0
+    },
+    "excuse me": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "excuse_me",
+      "duration": 12.0
+    },
+    "yes": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "yes",
+      "duration": 12.0
+    },
+    "no": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "no",
+      "duration": 12.0
+    },
+    "help": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "help",
+      "duration": 12.0
+    },
+    "emergency": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "emergency",
+      "duration": 12.0
+    },
+    "i need help": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "i_need_help",
+      "duration": 12.0
+    },
+    "i am fine": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "i_am_fine",
+      "duration": 12.0
+    },
+    "i understand": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "i_understand",
+      "duration": 12.0
+    },
+    "i do not understand": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "i_do_not_understand",
+      "duration": 12.0
+    },
+    "goodbye": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "goodbye",
+      "duration": 12.0
+    },
+    "see you later": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "see_you_later",
+      "duration": 12.0
+    },
+    "happy birthday to you": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "happy_birthday_to_you",
+      "duration": 12.0
+    },
+    "i love you": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "i_love_you",
+      "duration": 12.0
+    },
+    "my name is": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "my_name_is",
+      "duration": 12.0
+    },
+    "nice to meet you": {
+      "tokens": [
+        "PHRASE"
+      ],
+      "phrase_id": "nice_to_meet_you",
+      "duration": 12.0
+    }
+  },
+  "alphabet": {
+    "a": {
+      "image": "letter_a.png",
+      "duration": 0.8
+    },
+    "b": {
+      "image": "letter_b.png",
+      "duration": 0.8
+    },
+    "c": {
+      "image": "letter_c.png",
+      "duration": 0.8
+    },
+    "d": {
+      "image": "letter_d.png",
+      "duration": 0.8
+    },
+    "e": {
+      "image": "letter_e.png",
+      "duration": 0.8
+    },
+    "f": {
+      "image": "letter_f.png",
+      "duration": 0.8
+    },
+    "g": {
+      "image": "letter_g.png",
+      "duration": 0.8
+    },
+    "h": {
+      "image": "letter_h.png",
+      "duration": 0.8
+    },
+    "i": {
+      "image": "letter_i.png",
+      "duration": 0.8
+    },
+    "j": {
+      "image": "letter_j.png",
+      "duration": 0.8
+    },
+    "k": {
+      "image": "letter_k.png",
+      "duration": 0.8
+    },
+    "l": {
+      "image": "letter_l.png",
+      "duration": 0.8
+    },
+    "m": {
+      "image": "letter_m.png",
+      "duration": 0.8
+    },
+    "n": {
+      "image": "letter_n.png",
+      "duration": 0.8
+    },
+    "o": {
+      "image": "letter_o.png",
+      "duration": 0.8
+    },
+    "p": {
+      "image": "letter_p.png",
+      "duration": 0.8
+    },
+    "q": {
+      "image": "letter_q.png",
+      "duration": 0.8
+    },
+    "r": {
+      "image": "letter_r.png",
+      "duration": 0.8
+    },
+    "s": {
+      "image": "letter_s.png",
+      "duration": 0.8
+    },
+    "t": {
+      "image": "letter_t.png",
+      "duration": 0.8
+    },
+    "u": {
+      "image": "letter_u.png",
+      "duration": 0.8
+    },
+    "v": {
+      "image": "letter_v.png",
+      "duration": 0.8
+    },
+    "w": {
+      "image": "letter_w.png",
+      "duration": 0.8
+    },
+    "x": {
+      "image": "letter_x.png",
+      "duration": 0.8
+    },
+    "y": {
+      "image": "letter_y.png",
+      "duration": 0.8
+    },
+    "z": {
+      "image": "letter_z.png",
+      "duration": 0.8
+    }
+  },
+  "numbers": {
+    "0": {
+      "image": "number_0.png",
+      "duration": 0.8
+    },
+    "1": {
+      "image": "number_1.png",
+      "duration": 0.8
+    },
+    "2": {
+      "image": "number_2.png",
+      "duration": 0.8
+    },
+    "3": {
+      "image": "number_3.png",
+      "duration": 0.8
+    },
+    "4": {
+      "image": "number_4.png",
+      "duration": 0.8
+    },
+    "5": {
+      "image": "number_5.png",
+      "duration": 0.8
+    },
+    "6": {
+      "image": "number_6.png",
+      "duration": 0.8
+    },
+    "7": {
+      "image": "number_7.png",
+      "duration": 0.8
+    },
+    "8": {
+      "image": "number_8.png",
+      "duration": 0.8
+    },
+    "9": {
+      "image": "number_9.png",
+      "duration": 0.8
+    }
+  },
+  "special": {
+    "space": {
+      "image": "space.png",
+      "duration": 0.5
+    },
+    "pause": {
+      "image": "pause.png",
+      "duration": 0.5
+    }
+  }
+}
